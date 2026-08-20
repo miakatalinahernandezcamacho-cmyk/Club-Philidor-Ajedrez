@@ -1,0 +1,170 @@
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+header {
+    background-color: #651519;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   MENÚ DE NAVEGACIÓN
+========================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+========================= */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+section {
+    background-color: #ffffff;
+    margin: 30px 0;
+    padding: 40px;
+    border-radius: 10px;
+    border: 2px solid #651519;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #651519;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+section p {
+    font-size: 17px;
+}
+
+/* =========================
+   SECCIÓN DE INICIO
+========================= */
+
+#inicio {
+    text-align: center;
+    padding: 80px 30px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+}
+
+#inicio h2 {
+    color: #ffffff;
+    font-size: 40px;
+}
+
+/* =========================
+   CLASES Y TORNEOS
+========================= */
+
+#clases,
+#torneos {
+    border-left: 8px solid #651519;
+}
+
+/* =========================
+   CONTACTO
+========================= */
+
+#contacto {
+    text-align: center;
+    background-color: #651519;
+    color: #ffffff;
+}
+
+#contacto h2 {
+    color: #ffffff;
+}
+
+/* =========================
+   PIE DE PÁGINA
+========================= */
+
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* =========================
+   DISEÑO PARA CELULARES
+========================= */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+    #inicio {
+        padding: 50px 20px;
+    }
+
+    #inicio h2 {
+        font-size: 30px;
+    }
+}
